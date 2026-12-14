@@ -180,6 +180,8 @@ near(0);
 imgs[0].onload=()=>$('load').remove();setTimeout(()=>$('load')&&$('load').remove(),6000);
 const pf=new St.PageFlip(book,{width:W/3,height:H/3,size:'stretch',minWidth:240,maxWidth:1100,minHeight:339,maxHeight:1555,maxShadowOpacity:.5,showCover:true,mobileScrollSupport:false,usePortrait:true,flippingTime:750});
 pf.loadFromHTML(pages);
+// a biblioteca força a capa a virar como capa dura (efeito de caixa 3D que estoura a tela); volta para folha normal
+try{pf.getPageCollection().getPage(0).setDensity('soft')}catch(e){}
 let lastSz='',busy=false,rt;const fit=()=>{clearTimeout(rt);rt=setTimeout(()=>{const sz=book.clientWidth+'x'+book.clientHeight;if(sz==lastSz)return;if(busy){fit();return}lastSz=sz;try{pf.update()}catch(e){}},150)};
 pf.on('changeState',e=>{busy=e.data!='read';if(!busy)fit()});
 try{new ResizeObserver(fit).observe(book)}catch(e){addEventListener('resize',fit)}
