@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catálogo Fluidra 2027</title>
-<meta name="claude:search" content="Flipbook interativo do Catálogo Fluidra 2027, com 176 páginas de equipamentos para piscina sobre fundo de água. Folheie com efeito de virar página, navegue pelo índice de capítulos e miniaturas, busque produtos, adicione notas, compartilhe com QR code, use zoom e tela cheia. Funciona como uma revista digital ou catálogo virtual.">
+<meta name="claude:search" content="Flipbook interativo do Catálogo Fluidra 2027, com 172 páginas de equipamentos para piscina sobre fundo de água. Folheie com efeito de virar página, navegue pelo índice de capítulos e miniaturas, busque produtos, adicione notas, compartilhe com QR code, use zoom e tela cheia. Funciona como uma revista digital ou catálogo virtual.">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--ui:#0b3a55;--ui2:#0e4a6b;--line:rgba(255,255,255,.12);--ink:#eef4f8;--soft:#a9c3d3;--acc:#2bb9d3;--side:270px}
@@ -119,7 +119,7 @@ main{flex:1;display:flex;flex-direction:column;position:relative}
  </div>
 </aside>
 <main>
- <div id="top"><span class="t">Catálogo Fluidra 2027</span><span class="sep hide"></span><label for="pg" class="hide">páginas:</label><input id="pg" aria-label="Página atual"><span id="tot">/ 176</span>
+ <div id="top"><span class="t">Catálogo Fluidra 2027</span><span class="sep hide"></span><label for="pg" class="hide">páginas:</label><input id="pg" aria-label="Página atual"><span id="tot">/ 172</span>
   <span class="r"><button id="bs" aria-label="Buscar"><svg viewBox="0 0 24 24"><path d="M10 3a7 7 0 0 1 5.6 11.2l5.1 5.1-1.4 1.4-5.1-5.1A7 7 0 1 1 10 3zm0 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10z"/></svg></button></span></div>
  <div id="stage">
   <div id="book"></div>
@@ -162,12 +162,12 @@ main{flex:1;display:flex;flex-direction:column;position:relative}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 <script>
 {
-const N=176,W=1241,H=1754,$=id=>document.getElementById(id);
+const N=172,W=1241,H=1754,$=id=>document.getElementById(id);
 // Endereço público usado no compartilhar e no código para inserir. Troque ao hospedar em outro site.
 const ARTIFACT='https://andredabliu.github.io/fluidra-catalogo-2027/';
 const BASE=/^https?:$/.test(location.protocol)&&!/claude|localhost|127\.0\.0\.1/.test(location.hostname)?location.origin+location.pathname:ARTIFACT;
 const DOWNLOAD='';// caminho de um PDF para o botão Baixar (vazio = botão oculto)
-const CH=[["Capa",1],["Institucional",2],["Sumário",13],["Índice de produtos",14],["Filtros",16],["Motobombas",28],["Aquecimento",40],["Iluminação e Automação",56],["Revestimentos",72],["Robôs",90],["Spas",112],["Tratamento de água",116],["Limpeza",128],["Desinfecção e controle",136],["Linha Branca e Inox",150],["Exterior da piscina",156],["Cepex",164],["Fluidra na América Latina",174],["Contracapa",176]];
+const CH=[["Capa",1],["Institucional",2],["Sumário",13],["Índice de produtos",14],["Filtros",16],["Motobombas",28],["Aquecimento",40],["Iluminação e Automação",56],["Revestimentos",72],["Robôs",90],["Spas",110],["Tratamento de água",114],["Limpeza",126],["Desinfecção e controle",134],["Linha Branca e Inox",146],["Exterior da piscina",152],["Cepex",160],["Fluidra na América Latina",170],["Contracapa",172]];
 const src=n=>'pages/p'+String(n).padStart(3,'0')+'.jpg';
 const thp=n=>{const i=n-1;return `${(i%15)/14*100}% ${Math.floor(i/15)/11*100}%`};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
